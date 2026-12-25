@@ -1,0 +1,61 @@
+:root{--ink:#162c42;--accent:#076861;--muted:#596976;--rule:#d8dfde;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+body{margin:auto;width:min(92%,968px);background:#fdfdfb;font:16px/1.57 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#273945;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none;text-underline-offset:4px}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+header,nav,.contact,.links,footer,.award{display:flex;align-items:center}
+header{justify-content:flex-end}
+footer,.award{justify-content:space-between}
+header{padding:21px 0;border-bottom:1px solid var(--rule)}
+
+
+nav{gap:32px;font-size:14px;font-weight:500}
+nav a{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1fr 211px;column-gap:8%;align-items:center;padding:48px 0 44px}
+.identity{align-self:end}
+h1,h2,h3{font-family:var(--serif);margin:0;color:var(--ink);font-weight:normal}
+h1{font-size:clamp(40px,5vw,57px);line-height:1.1;letter-spacing:-.045em}
+h1 span{display:inline-block;font:400 .49em 'Songti SC','STSong','Noto Serif CJK SC',serif;letter-spacing:.08em;color:#50667b;margin-left:.3em;vertical-align:.1em}
+.aff{margin:9px 0 20px;font-size:16px;font-weight:500;color:#526171}
+.bio{align-self:start}
+p{margin:0 0 11px}
+.portrait{grid-column:2;grid-row:1 / 3;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 28%;border:1px solid #e7e8e6;border-radius:8px;box-shadow:0 4px 14px #11283809}
+.contact,.links{font-size:14px;font-weight:550;gap:23px;flex-wrap:wrap}
+.contact{margin-top:20px}
+.contact a{display:flex;align-items:center;gap:6px}
+.contact svg{width:17px;height:17px}
+h2{display:flex;align-items:center;gap:19px;font-size:29px;letter-spacing:-.035em;line-height:1.3;margin-bottom:24px}
+h2:after{content:"";height:1px;background:var(--rule);flex:1}
+article{display:grid;grid-template-columns:33% 1fr;gap:4%;align-items:start}
+.teaser{margin:4px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:3px;font-size:11px;text-align:center;color:var(--muted)}
+.teaser i{display:block;background:url(calibcache.png) .34% 95.26% / 514.43% auto;aspect-ratio:1;margin-bottom:5px;border-radius:3px}
+.teaser span:nth-child(2) i{background-position-x:25.12%}
+.teaser span:nth-child(3) i{background-position-x:50%}
+.teaser span:nth-child(4) i{background-position-x:99.67%}
+.teaser span:nth-child(4){color:var(--accent);font-weight:650}
+.teaser small{display:block;font-size:inherit;font-variant-numeric:tabular-nums}
+.teaser figcaption{grid-column:1/-1;margin-top:6px;font-size:12px}
+.venue{font-size:13px;letter-spacing:.07em;font-weight:700;color:var(--accent)}
+.venue span{font-size:12px;letter-spacing:0;margin-left:6px;padding:2px 7px;background:#e5f2ed;border-radius:4px}
+h3{font-size:23px;letter-spacing:-.015em;line-height:1.23;margin:7px 0 9px;font-weight:bold}
+h3 a{color:inherit}
+.authors,.summary,.item,.award{font-size:15px}
+sup{line-height:0}
+.notes,time,footer{color:var(--muted);font-size:13px}
+.summary{margin:11px 0 10px}
+.columns{display:grid;grid-template-columns:1.2fr 1fr;gap:7%;margin:44px 0 36px}
+.item{margin-bottom:16px}
+.item time{float:right}
+.award{gap:12px;margin-bottom:13px}
+time{white-space:nowrap;font-variant-numeric:tabular-nums}
+footer{padding:20px 0 30px;border-top:1px solid var(--rule)}
+@media(max-width:800px){.hero{grid-template-columns:1fr 170px;column-gap:5%}.columns{grid-template-columns:1fr;gap:24px}.teaser{font-size:10px}article{grid-template-columns:37% 1fr}}
+@media(max-width:660px){
+body{width:89%;font-size:15px}header{padding:17px 0}nav{font-size:12px;gap:14px}
+.hero{grid-template-columns:1fr 24%;column-gap:4%;row-gap:20px;padding:30px 0 36px}
+.identity{align-self:center}.portrait{grid-row:1}.bio{grid-column:1/-1}
+h1{font-size:clamp(26px,7.7vw,40px)}h1 span{display:block;margin:6px 0 0;font-size:17px}.aff{margin:8px 0 0;font-size:13px;line-height:1.45}.aff a{display:block}.sep{display:none}
+.contact,.links{font-size:13px;gap:14px}.contact{row-gap:7px}
+h2{font-size:26px;margin-bottom:18px}article{display:flex;flex-direction:column;gap:14px}.teaser{width:100%;font-size:clamp(10px,3.1vw,12px);max-width:400px;margin:0}h3{font-size:21px}.columns{margin:34px 0 24px}.award,.item{font-size:14px}time,footer{font-size:12px}
+}
